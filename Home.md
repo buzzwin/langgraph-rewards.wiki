@@ -293,8 +293,3 @@ Whether you're building customer service bots, educational AI, or complex busine
 
 The future of AI agents isn't just about processing information - it's about learning from experience and continuously improving. With LangGraph Rewards, you can build agents that do exactly that.
 
----
-
-**Ready to get started?** Check out the [examples](examples/) directory for working code samples, or dive into the [documentation](src/langgraph_rewards/) to explore the full API.
-
-_Happy building! 🚀_
